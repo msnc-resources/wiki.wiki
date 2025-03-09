@@ -74,6 +74,7 @@ The ChatCtls.cab was the original version of MSN Chat and appears to have very l
   - 9.00.0305.1401 - [Download](https://web.archive.org/web/20231206211713/https://web.archive.org/web/20030623104353if_/http://fdl.msn.com:80/public/chat/msnchat45.cab)
 - **CLSID**: `F58E1CEF-A068-4c15-BA5E-587CAF3EE8C6`
 - **IRCVERS**: IRCVERS IRC8 MSN-OCX!9.02.0310.2401
+[MSNChat45 Interfaces](/msnc-resources/wiki/wiki/MSNChat45-Interfaces)
 
 ---
 
