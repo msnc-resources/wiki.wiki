@@ -1,0 +1,1 @@
+Documents the MSN Chat Protocol
